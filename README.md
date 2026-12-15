@@ -39,3 +39,12 @@ The Tele-ICU Matrix addresses clinical alarm fatigue and cognitive overload by c
    python -m http.server 8000
    ```
 3. Open `http://localhost:8000/frontend/matrix.html` in your web browser.
+
+## Getting Started
+
+1. Clone or open the repository.
+2. Launch a local static HTTP server:
+   ```bash
+   python -m http.server 8000
+   ```
+3. Open `http://localhost:8000/frontend/matrix.html` in your web browser.
