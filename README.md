@@ -48,3 +48,8 @@ The Tele-ICU Matrix addresses clinical alarm fatigue and cognitive overload by c
    python -m http.server 8000
    ```
 3. Open `http://localhost:8000/frontend/matrix.html` in your web browser.
+
+
+# Developer
+
+Tanish Sanghavi - tanishsanghavi2@gmail.com
